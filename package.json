@@ -1,0 +1,11 @@
+{
+  "name": "i18n-translate-api",
+  "version": "1.0.1",
+  "description": "CLI tool to translate i18n JSON files using AI. One command, multiple languages.",
+  "main": "src/index.js",
+  "bin": { "i18n-translate": "src/cli.js" },
+  "keywords": ["i18n", "translation", "nextjs", "next-intl", "json", "ai", "localization"],
+  "license": "MIT",
+  "repository": "TomyRioss/i18n-translate-api",
+  "engines": { "node": ">=14" }
+}
